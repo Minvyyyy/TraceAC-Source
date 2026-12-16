@@ -1,0 +1,34 @@
+name: DeapAC
+version: '2.0.0'
+main: ru.mevir.nyashac.NyashAC
+api-version: '1.21'
+author: mevir
+description: Advanced Machine Learning Anti-Cheat for Aim, TriggerBot, and Crystal PvP
+
+commands:
+  dac:
+    description: Main DeapAC command
+    aliases: [deapac, nac, nyashac]
+    permission: deapac.admin
+    usage: /<command> help
+  banwa:
+    description: Ban a player with an animation
+    aliases: [banwithanim]
+    permission: deapac.admin
+    usage: /<command> <player> <days> [reason] [anim1|anim2]
+  kickwa:
+    description: Kick a player with an animation
+    aliases: [kickwithanim]
+    permission: deapac.admin
+    usage: /<command> <player> [reason] [anim1|anim2]
+
+permissions:
+  deapac.admin:
+    description: Full administration access to DeapAC commands
+    default: op
+  deapac.see:
+    description: Ability to view anti-cheat detection alerts and player holograms
+    default: op
+  deapac.bypass:
+    description: Bypass all DeapAC neural network checks
+    default: false
